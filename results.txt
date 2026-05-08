@@ -1,0 +1,118 @@
+PS C:\Users\patel> & C:/Users/patel/AppData/Local/Programs/Python/Python314/python.exe "d:/Analysis/import pandas as pd.py"
+Loading tick file: occurrence tick.txt
+Usable tick records: 5
+Checking: occurrence Bos taurus.txt
+Checking: occurrence Branta canadensis.txt
+Checking: occurrence Canis lupus.txt
+Checking: occurrence Capra hircus.txt
+Checking: occurrence Cervus nippon.txt
+Checking: occurrence Equus ferus.txt
+Skipped occurrence Equus ferus.txt (no usable records)
+Checking: occurrence Oryctolagus cuniculus.txt
+Checking: occurrence Ovis aries.txt
+Checking: occurrence Sus scrofa.txt
+Checking: occurrence Vulpes vulpes.txt
+
+Done!
+Total matches found: 2
+Full results saved to: d:\Analysis\tick_host_matches_10days_10miles.csv
+Summary saved to: d:\Analysis\tick_host_match_summary.csv
+PS C:\Users\patel> & C:/Users/patel/AppData/Local/Programs/Python/Python314/python.exe "d:/Analysis/import pandas as pd.py"
+
+--- occurrence tick.txt ---
+Total rows: 520
+Rows missing usable date: 0
+Rows missing latitude: 515
+Rows missing longitude: 515
+Rows removed because date/lat/lon missing: 515
+Usable rows kept: 5
+
+--- occurrence Bos taurus.txt ---
+Total rows: 44
+Rows missing usable date: 0
+Rows missing latitude: 40
+Rows missing longitude: 40
+Rows removed because date/lat/lon missing: 40
+Usable rows kept: 4
+
+--- occurrence Branta canadensis.txt ---
+Total rows: 20
+Rows missing usable date: 0
+Rows missing latitude: 7
+Rows missing longitude: 7
+Rows removed because date/lat/lon missing: 7
+Usable rows kept: 13
+
+--- occurrence Canis lupus.txt ---
+Total rows: 156
+Rows missing usable date: 0
+Rows missing latitude: 96
+Rows missing longitude: 96
+Rows removed because date/lat/lon missing: 96
+Usable rows kept: 60
+
+--- occurrence Capra hircus.txt ---
+Total rows: 207
+Rows missing usable date: 0
+Rows missing latitude: 1
+Rows missing longitude: 1
+Rows removed because date/lat/lon missing: 1
+Usable rows kept: 206
+
+--- occurrence Cervus nippon.txt ---
+Total rows: 6254
+Rows missing usable date: 0
+Rows missing latitude: 435
+Rows missing longitude: 435
+Rows removed because date/lat/lon missing: 435
+Usable rows kept: 5819
+
+--- occurrence Equus ferus.txt ---
+Total rows: 2
+Rows missing usable date: 0
+Rows missing latitude: 2
+Rows missing longitude: 2
+Rows removed because date/lat/lon missing: 2
+Usable rows kept: 0
+
+--- occurrence Gallus gallus.txt ---
+Total rows: 83
+Rows missing usable date: 0
+Rows missing latitude: 74
+Rows missing longitude: 74
+Rows removed because date/lat/lon missing: 74
+Usable rows kept: 9
+
+--- occurrence Oryctolagus cuniculus.txt ---
+Total rows: 40
+Rows missing usable date: 0
+Rows missing latitude: 13
+Rows missing longitude: 13
+Rows removed because date/lat/lon missing: 13
+Usable rows kept: 27
+
+--- occurrence Ovis aries.txt ---
+Total rows: 11
+Rows missing usable date: 0
+Rows missing latitude: 6
+Rows missing longitude: 6
+Rows removed because date/lat/lon missing: 6
+Usable rows kept: 5
+
+--- occurrence Sus scrofa.txt ---
+Total rows: 13844
+Rows missing usable date: 0
+Rows missing latitude: 1199
+Rows missing longitude: 1199
+Rows removed because date/lat/lon missing: 1199
+Usable rows kept: 12645
+
+--- occurrence Vulpes vulpes.txt ---
+Total rows: 2315
+Rows missing usable date: 0
+Rows missing latitude: 80
+Rows missing longitude: 80
+Rows removed because date/lat/lon missing: 80
+Usable rows kept: 2235
+
+Done. Total matches: 2
